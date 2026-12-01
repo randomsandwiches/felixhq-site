@@ -507,3 +507,6 @@ header.top nav a.cta{white-space:nowrap}
 @media (max-width:600px){.mv-card .mv-row{margin:0 -20px;padding:0 20px 6px}.mv-card .mv-row li{flex-basis:72%}}
 .h-week + .h-people{padding-top:96px}
 @media (max-width:600px){.h-week + .h-people{padding-top:64px}}
+
+.h-lede.h-not{margin-top:14px;font-size:17px;color:#e6eeea}
+@media (max-width:600px){.h-lede.h-not{font-size:16px}}
