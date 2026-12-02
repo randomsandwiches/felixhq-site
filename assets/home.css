@@ -589,3 +589,57 @@ header.top nav a.cta{white-space:nowrap}
 .wk-brand strong{white-space:normal;overflow:visible}
 @media (min-width:1201px){.wk-list{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.wk-list li{padding:16px 14px 14px}.wk-head2{font-size:16px}}
 .wk-list .wk-signs li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:6px;padding:10px 0 0;border:0;border-radius:0;background:none;min-width:0}
+
+/* Source type labels, 2 Dec */
+.src-k{display:inline-block;font:700 10.5px/1 var(--sans,inherit);letter-spacing:.02em;color:#2f5d50;background:#e6efe9;border-radius:4px;padding:3px 5px 3px;margin:0 6px 3px 0;vertical-align:1px;white-space:nowrap}
+.b-signs .t .src-k{font-size:11px}
+.sci-where{max-width:70ch;margin:-14px 0 30px;font-size:15.5px;line-height:1.6;color:var(--muted)}
+.sci-where strong{color:var(--ink)}
+
+/* The science behind the score, 2 Dec */
+.h-sci h2{margin:0 0 14px;max-width:none}
+.h-sci .sci-lede{max-width:64ch;margin:0 0 16px;font-size:19px;color:var(--ink)}
+.h-sci .sci-where{margin:0 0 40px}
+.sx-h{font:600 21px/1.25 var(--serif);margin:0 0 8px;color:var(--ink)}
+.sx-note{margin:0 0 16px;color:var(--muted);font-size:15px;line-height:1.55;max-width:68ch}
+.sx-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:40px}
+.sx-g{border:1px solid var(--line);border-radius:12px;background:#fff;padding:16px 16px 8px}
+.sx-g h4{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--ink)}
+.sx-g ul{list-style:none;margin:0;padding:0}
+.sx-g li{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"s p" "k p";column-gap:12px;row-gap:3px;padding:9px 0;border-top:1px solid var(--mist)}
+.sx-g li:first-child{border-top:0}
+.sx-s{grid-area:s;font-size:14.5px;line-height:1.4;color:var(--ink)}
+.sx-g .src-k{grid-area:k;justify-self:start;margin:0}
+.sx-p{grid-area:p;align-self:center;font-weight:700;font-size:14px;white-space:nowrap;padding:3px 8px;border-radius:6px}
+.sx-p.pos{background:#fbefd5;color:#8a5a00}
+.sx-p.neg{background:#f6e3df;color:#9a3324}
+.sx-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:16px}
+.sx-card{border:1px solid var(--line);border-radius:12px;background:#fff;padding:20px}
+.sx-decay{list-style:none;margin:0;padding:0}
+.sx-decay li{display:grid;grid-template-columns:112px minmax(0,1fr) 40px;align-items:center;gap:10px;padding:6px 0;font-size:14px}
+.sx-decay b{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,#2f5d50,#c49a3c);min-width:3px}
+.sx-decay em{font-style:normal;font-weight:700;text-align:right;color:#8a5a00}
+.sx-scale{display:flex;gap:3px;margin:6px 0 16px}
+.sx-scale span{display:flex;flex-direction:column;gap:3px;padding:10px 6px;border-radius:6px;font-size:12.5px;font-weight:700;line-height:1.2;min-width:0}
+.sx-scale small{font-weight:500;font-size:11.5px;opacity:.85}
+.sx-scale .l0{background:#eef1ef;color:#55635c}.sx-scale .l1{background:#e1ebe5;color:#2f5d50}.sx-scale .l2{background:#cfe0d6;color:#244a40}
+.sx-scale .l3{background:#f3dfb4;color:#7a4f00}.sx-scale .l4{background:#e5c27a;color:#4f3300}
+.sx-walk{list-style:none;margin:0 0 12px;padding:0}
+.sx-walk li{display:grid;grid-template-columns:82px minmax(0,1fr) 34px 78px;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--mist);font-size:14px}
+.sx-walk li:first-child{border-top:0}
+.sx-walk .d{color:var(--muted);font-size:13px}
+.sx-walk .t{line-height:1.4}
+.sx-walk .p{font-weight:700;color:#8a5a00;text-align:right}
+.sx-walk .c{font-weight:700;text-align:right;font-size:13px}
+.sx-walk li.old{opacity:.55}
+@media (max-width:900px){.sx-two{grid-template-columns:1fr}}
+@media (max-width:600px){
+  .h-sci .sci-lede{font-size:17.5px}
+  .sx-groups{grid-template-columns:1fr}
+  .sx-card{padding:16px}
+  .sx-scale{flex-wrap:wrap}
+  .sx-scale span{flex:1 1 30% !important}
+  .sx-decay li{grid-template-columns:96px minmax(0,1fr) 34px}
+  .sx-walk li{grid-template-columns:minmax(0,1fr) 34px;grid-template-areas:"d d" "t p" "c c";row-gap:4px}
+  .sx-walk .d{grid-area:d}.sx-walk .t{grid-area:t}.sx-walk .p{grid-area:p}.sx-walk .c{grid-area:c;text-align:left;color:var(--muted)}
+}

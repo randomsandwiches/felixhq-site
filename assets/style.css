@@ -44,7 +44,7 @@ h3{font-size:23px}
 .btn.amber{background:var(--amber);border-color:var(--amber);color:var(--ink)}
 .btn:hover{filter:brightness(1.08)}
 
-/* Hero: same split as the LinkedIn banner, cream copy beside a green band */
+/* Hero: cream copy beside a green band */
 .hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:560px;border-bottom:1px solid var(--line)}
 .hero .copy{padding:80px 56px 72px max(24px,calc((100vw - 1120px)/2 + 24px))}
 .hero .band{background:var(--accent);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:48px 40px}

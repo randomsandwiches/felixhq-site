@@ -23,7 +23,7 @@ Felix is run by RandomSandwiches. It's for founders, MDs and new business leads 
 
 - Every fact links to a public source and shows the date it was checked.
 - Scores are Felix's judgement from public signs, not a guarantee.
-- Felix doesn't scrape LinkedIn or use other vendors' data.
+- Felix doesn't use other vendors' data.
 - Contact: hello@felixhq.app
 
 ## More detail
