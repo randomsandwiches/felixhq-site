@@ -832,3 +832,18 @@ footer a{min-width:44px;text-align:center}
 .sg-result{display:block}
 .sg-result .b-lvl{display:inline-block;margin:0 10px 0 0;vertical-align:1px}
 .sx-chips{gap:7px}.sx-chips li{padding:6px 10px}
+
+/* Wider signal spread, 2 Dec 2026: each sign carries its group; minus and not-counted signs */
+.sg-g{display:block;font:700 14px/1.3 var(--sans);color:#24493e;margin:0 0 3px}
+.sg.old .sg-g{color:#6a756f}
+.sg-p.neg{color:#9b2f1f}
+.sg-p.zero{color:#6a756f;font-weight:600}
+.sg.minus .sg-g{color:#9b2f1f}
+.wk-lv.vh{color:#13211c}.wk-lv.lo{color:var(--lv-lo)}
+.wk-list li.wk-vh{border-top:4px solid #13211c}
+.wk-list li.wk-lo{border-top:4px solid #c9d0cc}
+.wk-list li.wk-vh,.wk-list li.wk-lo{padding:20px 20px 10px}
+.wk-move.down{color:#9b2f1f}.wk-move.down::before{content:"\2193 "}
+.b-lvl.lo{background:var(--lv-lo-bg);color:var(--lv-lo)}
+@media (max-width:640px){.wk-list li.wk-vh,.wk-list li.wk-lo{padding:18px 16px 8px}}
+.home .sx-rule{max-width:58ch}
