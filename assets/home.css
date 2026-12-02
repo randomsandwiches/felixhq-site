@@ -851,3 +851,43 @@ footer a{min-width:44px;text-align:center}
 /* Brand logos in tiles (2 Dec 2026): the brand's own mark on white, initials as the fallback */
 .btile.blogo{background:#fff!important;box-shadow:inset 0 0 0 1px #e2e6e3;padding:0;overflow:hidden}
 .btile.blogo img{display:block;width:100%;height:100%;object-fit:contain}
+/* How it works, rebuilt 2 Dec 2026 */
+.h-how .hw-steps{list-style:none;counter-reset:hw;margin:0 0 36px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.h-how .hw-steps li{counter-increment:hw;background:var(--mist);border-radius:12px;padding:18px 18px 18px 58px;position:relative;font-size:16.5px;line-height:1.45}
+.h-how .hw-steps li::before{content:counter(hw);position:absolute;left:18px;top:17px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font:700 14px/28px var(--sans);text-align:center}
+.h-how .hw-steps b{display:block;font-size:17px;margin-bottom:3px}
+.h-how .hw-steps span{color:var(--muted)}
+.hw-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start}
+.hw-stack{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff}
+.hw-top{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.hw-top strong{display:block;font-size:17px}.hw-top small{color:var(--muted);font-size:13.5px}
+.hw-bar{display:flex;height:34px;border-radius:8px;overflow:hidden;background:#eef1ef;gap:2px}
+.hw-seg{display:flex;align-items:center;justify-content:center;color:#fff;font:700 12.5px/1 var(--sans);min-width:0}
+.hw-rest{flex:15}
+.c1{background:#24493e}.c2{background:#3a7262}.c3{background:#5f9584}.c4{background:#c49a3c}.c5{background:#9fb8ad}
+.hw-ticks{position:relative;height:30px;border-top:0;margin-bottom:6px}
+.hw-ticks span{position:absolute;top:4px;font-size:11.5px;color:var(--muted);padding-left:5px;border-left:1px solid #b9c4bf;line-height:1.1;height:22px;white-space:nowrap}
+.hw-ticks span:last-child{color:var(--brass-ink);font-weight:700}
+.hw-rows{list-style:none;margin:0;padding:0}
+.hw-rows li{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14.5px}
+.hw-rows i{width:12px;height:12px;border-radius:3px;display:block}
+.hw-rows li:nth-child(1) i{background:#24493e}.hw-rows li:nth-child(2) i{background:#3a7262}.hw-rows li:nth-child(3) i{background:#5f9584}.hw-rows li:nth-child(4) i{background:#c49a3c}.hw-rows li:nth-child(5) i{background:#9fb8ad}
+.hw-rows b{font-weight:600;display:block}.hw-rows small{color:var(--muted);font-size:12.5px}
+.hw-rows em{font-style:normal;font-weight:700;color:var(--accent)}
+.hw-rows .hw-zero i{background:#fff;box-shadow:inset 0 0 0 1px #b9c4bf}.hw-rows .hw-zero em{color:var(--muted)}
+.hw-out{margin:12px 0 0;font-size:15.5px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.hw-side h3{margin:0 0 12px}
+.hw-groups{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hw-g{background:var(--mist);border-radius:10px;padding:14px}
+.hw-g h3{font-size:15.5px;margin:0 0 4px}
+.hw-g p{margin:0;font-size:14px;line-height:1.45;color:var(--muted)}
+.hw-g .hw-ex{margin-top:8px;color:var(--ink);font-size:13.5px}
+.hw-rule{max-width:70ch;margin:28px 0 18px}
+.hw-more{border:1px solid var(--line);border-radius:12px;padding:0 18px}
+.hw-more summary{cursor:pointer;padding:16px 0;font-weight:600;color:var(--accent);list-style-position:inside}
+.hw-more[open]{padding-bottom:18px}
+.hw-more .hw-lv{margin:22px 0 4px}
+@media (max-width:900px){.hw-split{grid-template-columns:1fr}.h-how .hw-steps{grid-template-columns:1fr;gap:8px;margin-bottom:24px}}
+@media (max-width:520px){.hw-groups{grid-template-columns:1fr}.h-how .hw-steps li{padding:14px 14px 14px 52px;font-size:15.5px}.h-how .hw-steps li::before{left:14px;top:14px}.hw-stack{padding:16px}.hw-seg{font-size:11px}.hw-ticks span{font-size:10.5px}}
+@media (max-width:520px){.hw-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hw-g{padding:11px}.hw-g h3{font-size:14.5px}.hw-g p{font-size:13px}.hw-g .hw-ex{font-size:12.5px}.hw-rows li{padding:6px 0;font-size:14px}}
+@media (max-width:359px){.hw-groups{grid-template-columns:1fr}}
