@@ -719,3 +719,116 @@ header.top nav a.cta{white-space:nowrap}
 .sx-name h4{margin:2px 0 0}
 .sx-name .sx-src{margin:4px 0 0;line-height:1.4}
 @media (max-width:640px){.sx-name{margin:0 0 8px}.sx-name h4{margin:0}}
+
+/* ===== UX readability pass, 2 Dec 2026 (Jacob's one exception to the freeze) ===== */
+:root{--meta:#46524b;--lv-lo-bg:#eef1ef;--lv-lo:#3f4d46;--lv-md-bg:#dbe8e2;--lv-md:#24493e;--lv-hi-bg:#f6ecd6;--lv-hi:#6b4d0f}
+
+/* 1. One headline, one line of explanation, then the detail */
+.home section h2{font-size:clamp(30px,6.4vw,44px);line-height:1.08;margin:0 0 10px;max-width:22ch}
+.home .h-body,.home .mv-kick,.home .fw-line,.home .for-head .h-body{font-size:clamp(17px,2.2vw,19px);line-height:1.5;font-weight:400;color:var(--meta);max-width:58ch;margin:0 0 18px}
+.h-price .h-body{color:#d3ddd8}
+.home .ex-h3{font-size:clamp(24px,4.6vw,30px);line-height:1.15}
+
+/* 5. Line length on desktop */
+.home section p{max-width:68ch}
+.home .wk-list p,.home .build p,.home .person p,.home .plan-card p,.home .sx-card p,.home .h-price .price-card p{max-width:none}
+
+/* 7. One badge style for sources, one set of level colours */
+.src-k{display:inline-block;font:700 12px/1 var(--sans);letter-spacing:0;color:#24493e;background:#e3ede7;border-radius:4px;padding:4px 7px;margin:0 8px 0 0;vertical-align:1px;text-transform:none}
+.b-lvl{font-size:15px;padding:6px 12px;border-radius:7px}
+.b-lvl.lo{background:var(--lv-lo-bg);color:var(--lv-lo)}
+.b-lvl.md{background:var(--lv-md-bg);color:var(--lv-md)}
+.b-lvl.hi{background:var(--lv-hi-bg);color:var(--lv-hi)}
+.wk-lv{color:var(--lv-md)}.wk-lv.hi{color:var(--lv-hi)}
+
+/* The shared sign row: sign first, then source badge with source and date, points or level on the right */
+.sg{display:grid!important;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;row-gap:4px;align-items:baseline;padding:12px 0!important;border-top:1px solid var(--line)!important;background:none!important}
+.sg-t{grid-column:1;grid-row:1;font-size:16px;font-weight:600;line-height:1.35;color:var(--ink)}
+.sg-m{grid-column:1;grid-row:2;font-size:14px;line-height:1.5;color:var(--meta)}
+.sg-m a{color:var(--meta);text-decoration:underline;text-underline-offset:2px;display:inline-block;padding:12px 0;margin:-12px 0}
+.sg-p{grid-column:2;grid-row:1;font-size:15px;font-weight:700;color:var(--lv-hi);white-space:nowrap;text-align:right}
+.sg-p.lvx{font-size:14px;color:var(--meta);font-weight:600}
+.sg-p.lvx.now{color:var(--lv-md);font-weight:700}
+.sg.old .sg-t,.sg.old .sg-p{color:#6a756f}.sg.old .sg-t{font-weight:500}
+.sg.old{opacity:1!important}
+
+/* 3. Week cards: level and timing first */
+.wk-list li.wk-hi,.wk-list li.wk-md{padding:20px 20px 10px}
+.wk-brand{font-size:16px}.wk-brand strong{font-weight:700}
+.wk-lv{font-size:40px;margin:14px 0 4px}
+.wk-for{font:500 16.5px/1.4 var(--sans);color:var(--ink);margin:0}
+.wk-for strong{font-weight:700;white-space:nowrap}
+.wk-move{font-size:14.5px;margin:8px 0 14px;color:var(--lv-md)}
+.wk-list .wk-signs{border-top:0;margin:0}
+.wk-list .wk-signs li.sg{display:grid!important}
+.wk-head a.mv-link{min-height:44px;display:inline-flex;align-items:center}
+
+/* 4. AllSaints and LEON as one story */
+.b-head{align-items:flex-start;flex-wrap:wrap;row-gap:6px}
+.b-head>div{flex:1 1 180px;min-width:0}
+.b-head small{display:block;font-size:14.5px;line-height:1.4;color:var(--meta);margin-top:4px}
+.b-zones span{font-size:13px;color:var(--meta)}
+.b-signs{margin-top:14px}
+.b-out{border-top:0;margin-top:4px;padding:14px 16px;background:var(--mist);border-radius:10px}
+.b-out p{font-size:16px;line-height:1.5;color:var(--meta)}
+.b-out strong{display:block;font-size:17px;margin-bottom:4px}
+.b-replay{min-height:44px;font-size:14.5px}
+.person header p{font-size:15px;color:var(--meta)}
+.person dt{font-size:14px}
+.person dd{font-size:16px}
+.person .src{font-size:14px;color:var(--meta)}
+.plan-card .pc-head small{font-size:14.5px}
+.plan-card .when{font-size:14px}
+.sx-walk{margin:4px 0 14px}
+.sx-walk li.sg:first-child{border-top:0!important}
+.sg-result{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0;padding:14px 16px;background:var(--mist);border-radius:10px;font-size:16px;line-height:1.45;color:var(--ink)}
+.sg-result .b-lvl{margin:0}
+
+/* 2 and 3. Science table: readable chips, sources under the group name */
+.sx-row h4,.sx-name h4{font-size:17px}
+.sx-name .sx-src,.sx-src{font-size:14px;color:var(--meta)}
+.sx-chips{gap:8px}
+.sx-chips li{font-size:15px;padding:7px 10px;color:var(--ink)}
+.sx-chips li b{font-size:13.5px;color:var(--lv-hi)}
+.sx-chips li.neg b{color:#8f2f21}
+.sx-card h3,.sx-h{font-size:20px}
+.sx-note{font-size:16px;color:var(--meta)}
+.sx-scale span,.sx-scale small{font-size:14px!important}
+.sx-scale .l0,.sx-scale .l1,.sx-scale .l2,.sx-scale .l3,.sx-scale .l4{font-size:14.5px}
+.h-sci .sx-rule{font-size:16px;color:var(--meta)}
+
+/* Compare table: Felix column is the one the eye lands on */
+.h-vs td,.h-vs th{font-size:15.5px}
+.h-vs td:first-of-type{color:var(--meta)}
+
+/* 8. Tap targets */
+.home .small a,.h-price a:not(.btn),.h-req .fine a,footer a{display:inline-block;padding:12px 0;margin:-12px 0}
+footer a{min-height:44px;line-height:20px}
+.fw-tabs button{min-height:44px}
+.h-req label input[type=checkbox]{width:24px;height:24px}
+
+/* 6. Sticky "Get your free brief" on phones */
+.m-cta{display:none}
+@media (max-width:640px){
+  body.is-home header.top nav a.cta{display:none}
+  .m-cta{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(19,33,28,.08)}
+  .m-cta[hidden]{display:none}
+  .m-cta .btn{display:block;width:100%;text-align:center;min-height:50px;line-height:22px;font-size:17px;background:var(--brass);border-color:var(--brass);color:var(--forest);box-sizing:border-box}
+  body.has-mcta footer{padding-bottom:90px}
+  .wk-lv{font-size:36px}
+  .wk-list li.wk-hi,.wk-list li.wk-md{padding:18px 16px 8px}
+  .sg-t{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.m-cta{transition:none}}
+.b-signs li.sg,.sx-walk li.sg,.wk-list .wk-signs li.sg{grid-template-columns:minmax(0,1fr) auto!important;grid-template-areas:none!important;gap:4px 14px!important}
+.b-zones span{font-size:13.5px}
+.home .small,.h-price .small,.h-price p.small{font-size:14.5px}
+.h-price .small a{font-size:14.5px}
+footer a{padding:12px 4px;margin:-12px 0}
+.build .b-tile,.plan-card .b-tile{color:#e6bd6c}
+footer a{min-width:44px;text-align:center}
+.nw{white-space:nowrap}
+.b-head>div{flex:1 1 0}
+.sg-result{display:block}
+.sg-result .b-lvl{display:inline-block;margin:0 10px 0 0;vertical-align:1px}
+.sx-chips{gap:7px}.sx-chips li{padding:6px 10px}
