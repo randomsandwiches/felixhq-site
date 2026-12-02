@@ -4,3 +4,6 @@
 /watchlist /shortlist/ 301
 /watchlist/ /shortlist/ 301
 /watchlist/* /shortlist/:splat 301
+/track-record / 301
+/track-record/ / 301
+/track-record/* / 301
