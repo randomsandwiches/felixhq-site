@@ -713,3 +713,9 @@ header.top nav a.cta{white-space:nowrap}
   .fw-tabs button{padding:11px 10px;font-size:14.5px}
   .fw-line{font-size:16px}
 }
+
+/* 2 Dec final pass: source line sits under each group name */
+.sx-name{grid-row:auto}
+.sx-name h4{margin:2px 0 0}
+.sx-name .sx-src{margin:4px 0 0;line-height:1.4}
+@media (max-width:640px){.sx-name{margin:0 0 8px}.sx-name h4{margin:0}}
