@@ -696,3 +696,20 @@ header.top nav a.cta{white-space:nowrap}
 @media (max-width:600px){.sx-three{grid-template-columns:1fr}.sx-three .sx-card:last-child{grid-column:auto}}
 .sx-three .sx-scale{flex-wrap:wrap}.sx-three .sx-scale span{flex:1 1 30% !important}
 .b-signs .p{font-size:11px !important;font-weight:600;color:#9aa59f !important}
+
+/* Felix where you already work (2 Dec) */
+.h-fw{padding:88px 0 92px}
+.h-fw h2{margin:0 0 20px}
+.fw-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.fw-tabs button{font:600 15px/1 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:11px 18px;min-height:44px;cursor:pointer}
+.fw-tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.fw-tabs button:focus-visible,.fw-shot:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.fw-line{margin:0 0 14px;font-size:17px;color:var(--muted);max-width:62ch}
+.fw-shot{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(28,38,33,.08)}
+.fw-shot img{display:block;width:100%;height:auto}
+@media (max-width:640px){
+  .h-fw{padding:60px 0 64px}
+  .fw-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .fw-tabs button{padding:11px 10px;font-size:14.5px}
+  .fw-line{font-size:16px}
+}
