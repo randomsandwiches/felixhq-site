@@ -847,3 +847,7 @@ footer a{min-width:44px;text-align:center}
 .b-lvl.lo{background:var(--lv-lo-bg);color:var(--lv-lo)}
 @media (max-width:640px){.wk-list li.wk-vh,.wk-list li.wk-lo{padding:18px 16px 8px}}
 .home .sx-rule{max-width:58ch}
+
+/* Brand logos in tiles (2 Dec 2026): the brand's own mark on white, initials as the fallback */
+.btile.blogo{background:#fff!important;box-shadow:inset 0 0 0 1px #e2e6e3;padding:0;overflow:hidden}
+.btile.blogo img{display:block;width:100%;height:100%;object-fit:contain}
