@@ -891,3 +891,15 @@ footer a{min-width:44px;text-align:center}
 @media (max-width:520px){.hw-groups{grid-template-columns:1fr}.h-how .hw-steps li{padding:14px 14px 14px 52px;font-size:15.5px}.h-how .hw-steps li::before{left:14px;top:14px}.hw-stack{padding:16px}.hw-seg{font-size:11px}.hw-ticks span{font-size:10.5px}}
 @media (max-width:520px){.hw-groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hw-g{padding:11px}.hw-g h3{font-size:14.5px}.hw-g p{font-size:13px}.hw-g .hw-ex{font-size:12.5px}.hw-rows li{padding:6px 0;font-size:14px}}
 @media (max-width:359px){.hw-groups{grid-template-columns:1fr}}
+/* 6 Dec: relative levels, even scale, agency-now lines */
+.b-track.even{background:linear-gradient(90deg,#edf1ef 0 25%,#e4ebe8 25% 50%,#f3ead6 50% 75%,#ead9b0 75%)}
+.b-zones.even{display:grid;grid-template-columns:repeat(4,1fr);height:auto;position:static}
+.b-zones.even span{position:static;text-align:left}
+.b-zones.even span:last-child{text-align:right}
+.sx-scale.even{display:grid;grid-template-columns:repeat(5,1fr)}
+.sx-scale.even span{flex:none}
+.wk-note,.wk-now,.hw-now{font-size:14px;color:var(--ink);margin:8px 0 0;line-height:1.45}
+.wk-note .src-k{margin-right:6px}
+.hw-now{margin-top:10px}
+.c6{background:#c9d6d0}.hw-rows li:nth-child(6) i{background:#c9d6d0}
+@media (max-width:760px){.sx-scale.even{grid-template-columns:repeat(2,1fr)}.sx-scale.even .l4{grid-column:1/-1}}
