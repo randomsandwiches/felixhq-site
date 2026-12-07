@@ -903,3 +903,5 @@ footer a{min-width:44px;text-align:center}
 .hw-now{margin-top:10px}
 .c6{background:#c9d6d0}.hw-rows li:nth-child(6) i{background:#c9d6d0}
 @media (max-width:760px){.sx-scale.even{grid-template-columns:repeat(2,1fr)}.sx-scale.even .l4{grid-column:1/-1}}
+.hw-lede{margin:0 0 14px;font-size:16px;line-height:1.5;color:var(--muted);max-width:60ch}
+@media (max-width:520px){.hw-lede{font-size:15px}}
