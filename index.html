@@ -312,7 +312,7 @@
     /* Pre-select the kind of agency from a cold-email link (fam=...) */
     try{var fam=new URLSearchParams(location.search).get('fam'); if(fam){var at0=document.getElementById('atype'); for(var i=0;i<at0.options.length;i++){if(at0.options[i].getAttribute('data-family')===fam){at0.selectedIndex=i;break;}}}}catch(e){}
     var f=document.getElementById('brief-form');
-    f.addEventListener('submit',function(){
+    f.addEventListener('submit',function(ev){
       var sel=document.getElementById('sector'), opt=sel.options[sel.selectedIndex];
       var s=opt.getAttribute('data-brief')||'', sname=opt.textContent;
       document.getElementById('sector_name').value=sname;
@@ -344,6 +344,19 @@
           fetch('https://app.kit.com/forms/10226330/subscriptions',{method:'POST',body:fd,mode:'no-cors',keepalive:true});
         }catch(e){}
       }
+      /* Send to FormSubmit in the background, then show Felix's own thanks page. A normal submit is the fallback. */
+      try{
+        if((f.querySelector('input[name=_honey]')||{}).value){return;}
+        ev.preventDefault();
+        var o={}; new FormData(f).forEach(function(v,k){if(k!=='_next'&&k!=='_honey'){o[k]=v;}});
+        var done=false, go=function(){if(done){return;} done=true; location.href=document.getElementById('next').value;};
+        var fb=function(){if(done){return;} done=true; f.submit();};
+        var t=setTimeout(go,8000);
+        fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(o)})
+          .then(function(r){return r.json();})
+          .then(function(j){clearTimeout(t); if(j&&String(j.success)==='true'){go();}else{fb();}})
+          .catch(function(){clearTimeout(t); fb();});
+      }catch(e){}
     });
   }catch(e){}
 })();
