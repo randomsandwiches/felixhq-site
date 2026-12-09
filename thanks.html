@@ -41,7 +41,7 @@
   var q=new URLSearchParams(location.search), s=q.get('s'), pend=q.get('pending');
   if(pend){
     document.querySelector('h1').textContent='Your '+pend.toLowerCase()+' brief is on its way.';
-    document.getElementById('lead').textContent='Felix is building your '+pend.toLowerCase()+' sector now and will email your brief within 2 working days. In the meantime, the briefs below show what you'll get.';
+    document.getElementById('lead').textContent='Felix is building your '+pend.toLowerCase()+' sector now and will email your brief within 2 working days. In the meantime, the briefs below show what you\'ll get.';
     document.getElementById('brief-link').textContent='See an example brief';
     document.getElementById('brief-link').href='briefs/food-drink.html';
   }
